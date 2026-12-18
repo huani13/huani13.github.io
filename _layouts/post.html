@@ -2,6 +2,7 @@
 layout: default
 ---
 <article>
+  {% if page.draft %}<p class="draft-label">Draft, not published yet</p>{% endif %}
   <h1>{{ page.title }}</h1>
   <p class="meta">{{ page.date | date: '%-d %B %Y' }}</p>
   {{ content }}

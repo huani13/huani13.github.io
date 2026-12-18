@@ -35,6 +35,14 @@ header {
 nav a { margin-left: 1rem; }
 
 .meta { color: var(--muted); font-size: 0.9rem; }
+.draft-label {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border: 1px dashed var(--muted);
+  border-radius: 4px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
 .post-list { list-style: none; padding: 0; }
 .post-list li { margin: 0.4rem 0; }
 .post-list .meta { margin-right: 0.75rem; font-variant-numeric: tabular-nums; }
