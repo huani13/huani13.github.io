@@ -1,0 +1,13 @@
+title: huani13
+description: Notes, projects, and things I'm learning.
+author: huani13
+
+# Change this one line when you move to a custom domain.
+url: "https://huani13.github.io"
+baseurl: ""
+
+permalink: /posts/:title/
+timezone: Asia/Jakarta
+
+plugins:
+  - jekyll-feed
