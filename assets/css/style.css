@@ -43,7 +43,11 @@ pre, code { background: var(--code-bg); border-radius: 4px; font-size: 0.9em; }
 code { padding: 0.1em 0.3em; }
 pre { padding: 0.8rem 1rem; overflow-x: auto; }
 pre code { padding: 0; }
-img { max-width: 100%; }
+img { max-width: 100%; height: auto; }
+figure { margin: 1.75rem 0; }
+figure img { display: block; margin: 0 auto; border-radius: 4px; }
+figcaption { margin-top: 0.5rem; color: var(--muted); font-size: 0.85rem; text-align: center; }
+hr { border: 0; border-top: 1px solid var(--muted); opacity: 0.3; margin: 2.5rem 0; }
 
 footer {
   margin-top: 4rem;

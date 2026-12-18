@@ -5,4 +5,4 @@ permalink: /about/
 ---
 # About
 
-Write a few lines about yourself here.
+Hi, my name is Faizal Husni. I am a software engineer.
