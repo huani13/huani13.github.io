@@ -39,7 +39,7 @@ header {
   color: var(--fg);
   text-decoration: none;
 }
-.logo { display: block; border-radius: 6px; }
+.logo { display: block; }
 nav a { margin-left: 1rem; }
 
 .meta { color: var(--muted); font-size: 0.9rem; }
