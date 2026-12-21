@@ -7,11 +7,20 @@
   {% if page.draft %}<meta name="robots" content="noindex">{% endif %}
   <meta name="description" content="{{ page.description | default: site.description }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/logo/logo-light-32.png' | relative_url }}" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/logo/logo-dark-32.png' | relative_url }}" media="(prefers-color-scheme: dark)">
+  <link rel="apple-touch-icon" href="{{ '/assets/images/logo/logo-light-180.png' | relative_url }}">
   {% feed_meta %}
 </head>
 <body>
   <header>
-    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <a class="site-title" href="{{ '/' | relative_url }}">
+      <picture>
+        <source srcset="{{ '/assets/images/logo/logo-dark-64.png' | relative_url }}" media="(prefers-color-scheme: dark)">
+        <img class="logo" src="{{ '/assets/images/logo/logo-light-64.png' | relative_url }}" alt="" width="32" height="32">
+      </picture>
+      {{ site.title }}
+    </a>
     <nav>
       <a href="{{ '/about/' | relative_url }}">About</a>
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>

@@ -28,10 +28,18 @@ a { color: var(--link); }
 header {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
   margin-bottom: 2.5rem;
 }
-.site-title { font-weight: 700; color: var(--fg); text-decoration: none; }
+.site-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 700;
+  color: var(--fg);
+  text-decoration: none;
+}
+.logo { display: block; border-radius: 6px; }
 nav a { margin-left: 1rem; }
 
 .meta { color: var(--muted); font-size: 0.9rem; }
